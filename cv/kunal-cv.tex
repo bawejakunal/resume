@@ -1,0 +1,265 @@
+% LaTeX Curriculum Vitae Template
+%
+% Copyright (C) 2004-2009 Jason Blevins <jrblevin@sdf.lonestar.org>
+% http://jblevins.org/projects/cv-template/
+%
+% You may use use this document as a template to create your own CV
+% and you may redistribute the source code freely. No attribution is
+% required in any resulting documents. I do ask that you please leave
+% this notice and the above URL in the source code if you choose to
+% redistribute this file.
+
+\documentclass{article}
+
+\usepackage{hyperref}
+\usepackage{geometry}
+
+% Comment the following lines to use the default Computer Modern font
+% instead of the Palatino font provided by the mathpazo package.
+% Remove the 'osf' bit if you don't like the old style figures.
+
+\usepackage[sc]{mathpazo}%removed osf
+
+%text formatting
+\usepackage{textcomp}
+
+%package to draw lines
+\usepackage{tikz}
+
+%fancyhdr to change position of page number
+\usepackage{blindtext}
+\usepackage{fancyhdr}
+
+%enumitem to itemize nicely
+\usepackage{enumitem}
+
+% compact titles
+\usepackage[compact]{titlesec}
+
+% in conjunction with fancyhdr to align page number to bottom right
+\renewcommand{\headrulewidth}{0pt}
+% \fancyhead{}
+\fancyfoot{}
+
+% Set your name here
+\def\name{Kunal Baweja}
+
+
+% The following metadata will show up in the PDF properties
+\hypersetup{
+  colorlinks = true,
+  urlcolor = blue,
+  pdfauthor = {\name},
+  pdfkeywords = {computer, science, cryptography, engineering, masters, software, systems},
+  pdftitle = {Resume: \name},
+  pdfsubject = {Resume},
+  pdfpagemode = UseNone
+}
+
+\geometry{
+    letterpaper,
+    body={7.5in, 10.5in},
+    left=0.5in,
+    top=0.3in
+}
+
+%section heading redefine
+\titleformat*{\section}
+        {\rmfamily\mdseries\Large}
+
+% itemseparation
+\setlist[1]{itemsep=2pt,leftmargin=17pt}
+
+% Customize page headers
+\pagestyle{fancy}
+\thispagestyle{empty}
+
+% Don't indent paragraphs.
+\setlength\parindent{0em}
+\begin{document}
+
+\begin{center}
+{\huge \name}\\
+\hspace{3pt}+1-914-689-5240 $|$\hspace{3pt}\href{mailto:bawejakunal15@gmail.com}{bawejakunal15@gmail.com}\\
+\vspace{2pt}
+\href{https://github.com/bawejakunal}{https://github.com/bawejakunal} $|$\hspace{3pt}\href{https://www.linkedin.com/in/kunal-baweja}{https://www.linkedin.com/in/kunal-baweja}
+\end{center}
+
+%horizontal line
+\hrule
+\vspace{5pt}
+
+\section*{Professional Experience}
+\begin{itemize}
+    \item \textbf{Founding Software Engineer, Hexus AI Corp.} {\hfill Apr 2024 - Present}\\
+    - Developing backend platform and infra for AI enabled product tours, documentation and analytics for GTM teams.
+
+    \item \textbf{Co-founder \& CTO, justwords.ai (Choice AI Inc.)} {\hfill Jan 2024 - Mar 2024}\\
+    - Developed the AI tech stack and platform for personalized messaging for marketing content.
+    
+    \item \textbf{Staff Software Engineer, Reddit Inc. (Chat Discovery \& Distribution)} {\hfill May 2023 - Jan 2024}\\
+    - Developing Community Chat Recommendations for home feed, chat tab \& discover tab.\\
+    - Collaborating with product, data science and engineering teams to drive team's roadmap, strategy and engineering planning.
+    
+    \item \textbf{Staff Software Engineer, Twitter Inc. (Tech Lead, Notifications Product Engineering)} {\hfill Feb 2018 - May 2023}\\
+    - Product and infra engineering for recommended content, reminders and messaging notifications.\\
+    - A/B testing product and relevance changes for notifications sent out to customers.\\
+    - Lead technical strategy and project prioritizations focusing on growth and retention of Twitter users.\\
+    - Experiment \& Technical design shepherd for product and infra changes across tech stack.\\
+    - Collaborated with PM, Data Science, Design \& Legal on Notifications product strategy.\\
+    - Mentored engineers on the org towards technical skills and career growth.
+
+    \item \textbf{Software Development Intern, Max2 Inc (Internet Edge Services)} {\hfill Sept 2017 - Dec 2017}\\
+    - Developing microservices and applications for edge computing servers processing sensor readings from connected IoT devices.
+
+    \item \textbf{Developer Intern, 1010 Data Inc} {\hfill June 2017 - Aug 2017}\\
+    - File caching on ephemeral local disk from a public cloud based persistent data storage.
+
+    \item \textbf{Digital Centers Teaching Internship, Columbia University} {\hfill Sept 2016 - Apr 2017}\\
+    - Weekly Python programming lectures and workshops, open to everyone.
+
+    \item \textbf{Research Internship at TSUNAMi Center, National University of Singapore} {\hfill June 2015 - May 2016}\\
+    - Web and systems security, applied cryptography and distributed systems.
+    
+    \item \textbf{Summer Internship at Bentley Systems Inc., India} {\hfill May 2014 - July 2014}\\
+    - Prototype and REST API development for \textit{Bentley Connect Interoperability Services}
+
+    \item \textbf{Summer Internship at Bharat Heavy Electricals Limited, India} {\hfill May 2013 - July 2013}\\
+    - Software Development for \textit{BHEL Online Meeting Management System}
+\end{itemize}
+
+\section*{Education}
+\begin{itemize}
+    \item \textbf{Columbia University in the City of New York, USA} {\hfill Expected Dec 2017}\\
+    MS in Computer Science, GPA: 4.0/4.0
+    
+    \item \textbf{Birla Institute of Technology \& Science, Pilani K.K. Birla Goa Campus, India} {\hfill Aug 2011 - May 2015}\\
+    B.E.(Hons.) in Computer Science, GPA: 7.49/10
+
+\end{itemize}
+
+\section*{Publications \& Projects}
+\begin{enumerate}
+
+    \item \textbf{A Secure Sharding Protocol for Open Blockchains [Accepted: ACM CCS-2016]} {\hfill Oct 2016}\\
+    - Weblink: \href{http://dl.acm.org/citation.cfm?doid=2976749.2978389}{http://dl.acm.org/citation.cfm?doid=2976749.2978389}\\
+    - Authors: Loi Luu, Viswesh Narayanan, Chaodong Zheng, \textit{Kunal Baweja}, Seth Gilbert, Prateek Saxena
+
+    \item \textbf{Coverage Based Fault Injection Fuzzing} {\hfill Jan 2017 - May 2017}\\
+    - Detects security vulnerabilities caused by errors in execution environment of a program.\\
+    - Github: \href{https://github.com/akshaynagpal/cbfi}{https://github.com/akshaynagpal/cbfi}
+
+    \item \textbf{Frame-Seller: Simple demo for an e-commerce platform}{\hfill Jan 2017 - Apr 2017}\\
+    - Extensively used AWS for API development as a course project.\\
+    - Github: \href{https://github.com/bawejakunal/Frame-Seller}{https://github.com/bawejakunal/Frame-Seller}
+
+    \item \textbf{Sigma Learn - Class Room Lectures to Student Notes [Columbia ADI Hackathon]} {\hfill Jan 2017}\\
+    - Converts classroom lectures to text transcripts and summary in realtime.\\
+    - Weblink: \href{https://devpost.com/software/sigma-learn}{https://devpost.com/software/sigma-learn}
+
+    \item \textbf{ParkWizard - Real Time Street Parking Information} {\hfill Dec 2016}\\
+    - Android application to search and crowdsource information of street parking locations\\
+    - Github: \href{https://github.com/sas2387/ParkWizard}{https://github.com/sas2387/ParkWizard}
+
+    \item \textbf{WeShare: A Coercion Resistant and Scalable Storage Cloud}{\hfill Jun 2015 - Aug 2015}\\
+    - A Google Chrome Extension to securely share files over cloud storage services.\\
+    - Github: \href{https://github.com/bawejakunal/MyCrest}{https://github.com/bawejakunal/MyCrest}
+    
+    \item \textbf{A Vnode Level Stackable Encrypted Filesystem}{\hfill March 2015}\\
+    - Implemented a local vnode level stackable encrypted filesystem using \href{http://wrapfs.filesystems.org/}{Wrapfs} as a base.\\
+    - Github: \href{https://github.com/bawejakunal/wrapfs-aes}{https://github.com/bawejakunal/wrapfs-aes}
+    
+    \item \textbf{Intercepting Kernel System Calls}{\hfill Jan 2015}\\
+    - Loadable Kernel Module to intercept the open() system call in Linux (self learning project)\\
+    - Github: \href{https://github.com/bawejakunal/Intercept-System-Calls}{https://github.com/bawejakunal/Intercept-System-Calls}
+
+    \item \textbf{Generalised Vector Space Model}{\hfill Nov 2014}\\
+    - Document ranking using GVSM, done as a course project for Information Retrieval Course.\\
+    - Github: \href{https://github.com/bawejakunal/Generalised-Vector-Space-Model}{https://github.com/bawejakunal/Generalised-Vector-Space-Model}
+    
+    \item \textbf{Predicting Telemarketing Call Patterns}{\hfill Oct 2014}\\
+    - C4.5 decision tree algorithm implemented on hadoop framework to predict the marketing call\\
+    \hspace*{0.7em}patterns of a bank offering loans.
+
+    \item \textbf{Bentley Connect Interoperability Services (BCIS)}{\hfill May 2014 - July 2014}\\
+    - Developed REST API endpoints and prototypes for BCIS to synchronize data and services\\
+    \hspace*{0.7em}among various stakeholders of an infrastructure development project.
+    
+    \item \textbf{Symmetric Parallel Computing Cluster for Matrix Multiplication}{\hfill April 2014}\\
+    - Implemented a Beowulf Cluster with 4 nodes to compute product of matrices as a course project.\\
+    - Note: Although we achieved fault tolerance for nodes, the system lacked in scalability goals.
+    
+    \item \textbf{BHEL Online Meeting Management System}{\hfill May 2013 - Jul 2013}\\
+    - Salient Features: email reminders, calendar updates, file uploads, employee name search\\
+    - Demo Presentation: \href{https://goo.gl/2g8aAo}{https://goo.gl/2g8aAo}
+    
+    \item \textbf{8-Way Set Associative Cache with FIFO Replacement and Write Back Policy}{\hfill Oct 2013}\\
+    - A verilog implementation of cache as part of the undergraduate subject on Computer Architecture.\\
+    - Github: \href{https://github.com/bawejakunal/Set-Associative-Cache}{https://github.com/bawejakunal/Set-Associative-Cache}
+    
+\end{enumerate}
+
+\section*{Teaching Experience}
+\begin{itemize}
+    \item \textbf{Course Assistant, Introduction to Programming with Python, Columbia University} {\hfill Feb 2017 - May 2017}\\
+    - Organized office hours for students and evaluated course assignments.
+
+    \item \textbf{Teaching Assistant for Data Structures and Algorithms (BITS Pilani Goa Campus)}{\hfill Jan 2015 - Apr 2015}\\
+    - The course was conducted for undergraduate students by \href{http://www.bits-pilani.ac.in/goa/rsj/profile}{Mr. Ramprasad Joshi}.
+    
+    \item \textbf{Teaching Assistant for Object Oriented Programming (BITS Pilani Goa Campus)}{\hfill Aug 2014 - Nov 2014}\\
+    - The course was conducted for undergraduate students by \href{http://universe.bits-pilani.ac.in/goa/tsrkp/Profile}{Mr. TSRK Prasad}.
+    
+    \item \textbf{Teaching Assistant for Advanced Computer Organisation (BITS Pilani Goa Campus)}{\hfill Jan 2014 - Apr 2014}\\
+    - The course was conducted for undergraduate students by \href{http://www.bits-pilani.ac.in/goa/lucy/profile}{Dr. Lucy J. Gudino}.
+    
+    \item \textbf{Teaching Assistant for Computer Programming (BITS Pilani Goa Campus)}{\hfill Jan 2014 - Apr 2014}\\
+    - The course was conducted for undergraduate students by \href{http://universe.bits-pilani.ac.in/goa/biju/profile}{Dr. Biju K. Raveendran}.
+\end{itemize}
+
+
+\section*{Certifications, Electives \& Technical Skills}
+\begin{itemize}
+    \item \textbf{Coursera.org Certifications}\\
+    - Python For Everybody by University of Michigan (5 course specialization) \href{https://www.coursera.org/account/accomplishments/specialization/2B5PCJGZ9WEE}{[Certificate Link]}\\
+    - Machine Learning Foundations: A Case Study Approach by University of Washington \href{https://www.coursera.org/account/accomplishments/certificate/NDVXWMCYKX9N}{[Certificate Link]}
+    
+    \item \textbf{Technical Skills}\\
+    - Scala, Java, Python, Go, C/C++, GraphQL, Hadoop, JavaScript, HTML, CSS, SQL/NoSQL, AI/ML\\
+    - AWS, Google Cloud Platform (GCP), Azure, Docker, Distributed Systems, Microservices
+\end{itemize}
+
+\section*{Achievements}
+\begin{itemize}
+
+    \item \textbf{Selected as a delegate to HPAIR 2016 Harvard Conference}{\hfill Feb 2016}\\
+    - Selected as a delegate to \textbf{Entrepreneurship Panel} of \textbf{Harvard Project on Asian and International\\
+    \hspace*{0.7em}Relations Conference 2016}, Harvard 2016.
+    
+    \item \textbf{Selected as a delegate to HPAIR 2014 Conference, Tokyo}{\hfill Aug 2014}\\
+    - Selected as a delegate to \textbf{Technology Panel} of \textbf{Harvard Project on Asian and International\\
+    \hspace*{0.7em}Relations Conference 2014}, Tokyo.
+    
+    \item \textbf{Among Top 10\% students in National Standard Examination in Physics Regional Round}{\hfill 2010, 2011}\\
+    - NSEP is organised every year by \textbf{Indian Association of Physics Teachers(IAPT)} as part of\\
+    \hspace*{0.7em}selection process for \textbf{International Physics Olympiad}.
+
+    \item \textbf{Academic Excellence Scholarship in High School}{\hfill 2009-2011}\\
+    - Awarded 75\% scholarship at The Emerald Heights International School for consecutively two\\
+    \hspace*{0.7em}academic years.
+    
+\end{itemize}
+
+\section*{Extracurricular Activities}
+\begin{itemize}
+    \item \textbf{Photography Club Co-ordinator, BITS Pilani K.K. Birla Goa Campus}{\hfill 2013 - 2014}\\
+    - Photography enthusiast and active member of the students' photography club on campus.
+    
+    \item \textbf{Member, Department of Finance \& Assets Mangement, BITS Pilani K.K. Birla Goa Campus}{\hfill 2011 - 2013}\\
+    - Active member of Department of Finance \& Assets Management, which regulates the finances\\
+    \hspace*{0.7em}of student bodies on campus.
+    
+    \item Swimming, Table Tennis
+\end{itemize}
+
+\end{document}\grid
